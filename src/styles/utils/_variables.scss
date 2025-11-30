@@ -1,0 +1,49 @@
+//Colors 
+
+$black-color: rgb(21, 21, 21);
+$green-color: rgb(78, 225, 160);
+$dark-grey-color: rgb(36, 36, 36);
+$grey-color: rgb(217, 217, 217);
+$white-color: rgb(255, 255, 255);
+$red-color: rgb(255, 111, 91);
+
+
+
+//Breakpoints
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
+
+$grid-width: (
+  xs: 360px,
+  sm: 520px,
+  md: 720px,
+  lg: 880px,
+  xl: 1120px,
+  xxl: 1200px
+);
+
+//Layout
+
+
+//Grid
+$grid-columns: 12;
+
+//Spacings
+$spacings: (
+    m: margin,
+    mt: margin-top,
+    mb: margin-bottom,
+    ml: margin-left,
+    mr: margin-right,
+    p: padding,
+    pt: padding-top,
+    pb: padding-bottom,
+    pl: padding-left,
+    pr: padding-right,
+);

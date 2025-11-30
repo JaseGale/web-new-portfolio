@@ -1,0 +1,22 @@
+@use "../utils/variables" as *;
+
+aside{
+    padding-top: 72px;
+    width: 1110px;
+    height: 327px;
+    margin: 0 165px;
+    border-top: 1px solid $white-color;
+
+    .experience{
+        width: 1110px;
+        height: 254px;
+        grid-template-columns: 1fr 2fr 3fr;
+
+        .programming-lenguages{
+            width: 345px;
+            height: 98px;
+
+        }
+    }
+    
+}

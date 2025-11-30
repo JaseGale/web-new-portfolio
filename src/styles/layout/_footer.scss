@@ -1,0 +1,26 @@
+@use "sass:map";
+@use "../utils/variables" as *;
+
+footer{
+    background-color: $dark-grey-color;
+    height: 675px;
+    width: 1440px;
+    padding: 80px 165px;
+
+    .contact__container{
+        width: 1110px;
+        height: 327px;
+    }
+
+    .post-footer{
+        border-top: 2px solid $white-color;
+        margin-top: 70px;
+        padding: 40px 0;
+
+        .media-links-2{
+            a{
+                margin-left: 30px;
+            }
+        }
+    }
+}

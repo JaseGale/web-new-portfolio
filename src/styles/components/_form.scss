@@ -1,0 +1,80 @@
+@use "../utils/variables" as *;
+
+.form__input-group{
+    margin-bottom: 1rem;
+
+    .form__label{
+        display: block;
+    }
+
+    .form__inputs{
+        padding: 15px 0;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: -0.22px;
+        text-transform: uppercase;
+        width: 445px;
+        background-color: transparent;
+        display: block;
+        border: none;
+        outline: none;
+        border-bottom: 1px solid $white-color;
+        transition: .2s;
+
+        &.with-error {
+            border-bottom: 1px solid $red-color;
+        }
+        &:focus-visible{
+            border-bottom: 1px solid $green-color;
+        }
+    }
+
+    textarea{
+        resize: none;
+        scrollbar-width: none;
+        height: 60px;
+    }
+    .form__error{
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 16px;
+        letter-spacing: -0.17px;
+        color: $red-color;
+    }
+}
+
+.form__buttons{
+    margin-top: 20px;
+    .form__submit{
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 2.29px;
+        background-color: transparent;
+        color: $white-color;
+        border: none;
+        border-bottom: 2px solid $green-color;
+        transition: .5s;
+        &:hover{
+            color: $green-color;
+            cursor: pointer;
+        }
+    }
+.form__reset{
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 2.29px;
+        background-color: transparent;
+        color: $white-color;
+        border: none;
+        border-bottom: 2px solid $red-color;
+        transition: .5s;
+        &:hover{
+            color: $red-color;
+            cursor: pointer;
+
+        }
+    }
+}

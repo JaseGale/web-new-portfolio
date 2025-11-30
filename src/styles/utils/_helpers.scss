@@ -1,0 +1,29 @@
+@use "variables" as *;
+
+@each $key, $prop in $spacings {
+    @for $i from 0 through 12 {
+        .#{$key}-#{$i} {
+            #{$prop}: $i * 0.25rem;
+        }
+    }
+}
+
+.d-flex {
+    display: flex;
+}
+
+.algn-center{
+    align-items: center;
+}
+
+.fd-column{
+    flex-direction: column;
+}
+
+.spc-btwn{
+    justify-content: space-between;
+}
+
+.spc-arnd{
+    justify-content: space-around;
+}

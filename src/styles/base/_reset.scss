@@ -1,0 +1,50 @@
+@use "../utils/variables" as *;
+
+#root{
+    //width: 100%;
+    margin: 0 !important; 
+    box-sizing: border-box !important;
+    padding: 0 !important;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    //min-width: 1440px;
+    height: 3872px;
+    background-color: $black-color;
+    overflow-x: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.principal-box {
+    position: relative;
+    overflow: hidden;
+    height: 3872px;
+    .pattern-rings{
+        position: absolute;
+        height: 129px;
+        width: 530px;
+        top: 133px;
+        left: -100px;
+        z-index: 10;
+    }
+    .pattern-rings-2{
+        position: absolute;
+        z-index: 10;
+        left: 1149px;
+        top: 1077px;
+    }
+    .pattern-rings-3{
+        position: absolute;
+        z-index: 10;
+        left: -205px;
+        top: 3524px;
+    }
+}
