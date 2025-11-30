@@ -1,13 +1,25 @@
-import React from 'react'
 import Box from '../components/Box'
 import Text from '../components/Text'
+import { useScrollToContact } from '../hooks/useScrollToContact';
 
 function Main() {
+
+    const scrollToContact = useScrollToContact()
+
   return (
     <Box as='main'>
         <Box className="projects-and-contact d-flex spc-btwn algn-center">
             <Text as='h3'>Projects</Text>
-            <a href="#contact-me" className='contact-2'>CONTACT ME</a>
+            <a 
+                href="#!" 
+                className='contact-2'
+                onClick={(e) => {
+                    e.preventDefault();
+                    scrollToContact();
+                    }}
+                >
+                    CONTACT ME
+                </a>
         </Box>
         <Box as='section' className="projects">
             <Box className="project__card">

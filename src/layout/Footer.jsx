@@ -1,8 +1,7 @@
 import Box from '../components/Box'
-import Container from '../components/Container'
 import Text from '../components/Text'
 import ContactMe from './ContactMe'
-import { faFacebook, faTwitter, faPinterest, faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons"
+import { faFacebook, faGithub, faLinkedin, faXTwitter } from "@fortawesome/free-brands-svg-icons"
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
 
@@ -25,14 +24,14 @@ function Footer() {
         <Box className="post-footer">
           <Box className="name-and-links d-flex spc-btwn">
               <Box className="adamkeyes">
-                <Text as="h2">adamkeyes</Text>
+                <Text as="h2">jasongaleano</Text>
               </Box>
 
               <Box className="media-links-2 d-flex spc-btwn">
-              <a href="https://github.com"><FontAwesomeIcon icon={faGithub} size='2x'/></a>
-              <a href="https://facebook.com"><FontAwesomeIcon icon={faFacebook} size='2x'/></a>
-              <a href="https://linkedin.com"><FontAwesomeIcon icon={faLinkedin} size='2x'/></a>
-              <a href="https://twitter.com"><FontAwesomeIcon icon={faTwitter} size='2x'/></a>
+              <a href="https://github.com/JaseGale"><FontAwesomeIcon icon={faGithub} size='2x'/></a>
+              <a href="https://web.facebook.com/JasonGaleano88/?locale=es_LA"><FontAwesomeIcon icon={faFacebook} size='2x'/></a>
+              <a href="https://www.linkedin.com/in/jason-galeano-ab3970264/"><FontAwesomeIcon icon={faLinkedin} size='2x'/></a>
+              <a href="https://x.com/GaleanoJas88"><FontAwesomeIcon icon={faXTwitter} size='2x'/></a>
               </Box>
           </Box>
         </Box>
